@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="tree_doodle" size="5.000000 5.389493" />
+    <ImageTarget name="house_doodle" size="5.000000 5.000000" />
+    <ImageTarget name="sun_doodle1" size="5.000000 5.281818" />
+  </Tracking>
+</QCARConfig>
